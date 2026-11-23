@@ -152,7 +152,7 @@ class BanproHandle:
                                 [
                                     Plain("已禁言 "),
                                     At(qq=int(sender_id)),
-                                    Plain(f"，理由：触发群违禁词「{word}」"),
+                                    Plain("，理由：触发群违禁词"),
                                 ]
                             )
                         )
